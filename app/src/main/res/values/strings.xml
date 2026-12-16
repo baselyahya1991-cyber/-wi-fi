@@ -1,0 +1,140 @@
+<resources>
+    <string name="app_name">مساعد Wi-Fi</string>
+    <string name="app_name_arabic">مساعد Wi-Fi</string>
+    <string name="splash_subtitle">اتصال أسهل... وتحكم أذكى</string>
+    <string name="developer_credit">المبرمج باسل الشرعاوي</string>
+    <string name="splash_tagline">اتصال أسهل... وتحكم أذكى</string>
+
+    <!-- Home Screen -->
+    <string name="home_subtitle">إدارة ذكية لشبكات الواي فاي وبوابات تسجيل الدخول</string>
+    <string name="wifi_status_title">حالة اتصال الواي فاي</string>
+    <string name="wifi_connected">متصل بشبكة Wi-Fi</string>
+    <string name="wifi_disconnected">الواي فاي غير متصل</string>
+    <string name="wifi_disconnected_hint">يرجى تشغيل Wi-Fi والاتصال بالشبكة أولاً ثم المحاولة مجدداً.</string>
+    <string name="wifi_ssid_label">الشبكة الحالية</string>
+    <string name="wifi_ssid_hidden_note">اسم الشبكة مخفي حسب إعدادات خصوصية النظام.</string>
+    <string name="captive_portal_detected_badge">بوابة تسجيل الدخول جاهزة للفتح</string>
+    <string name="wifi_validated_badge">الشبكة متصلة بالإنترنت</string>
+    <string name="wifi_checking_badge">جاري فحص حالة الشبكة...</string>
+
+    <!-- Speed Monitor -->
+    <string name="speed_section_title">حركة البيانات الحالية</string>
+    <string name="speed_section_note">معدل النقل الفعلي الآن (وليس اختبار سرعة عام)</string>
+    <string name="speed_download_label">التنزيل</string>
+    <string name="speed_upload_label">الرفع</string>
+    <string name="speed_unavailable">القياس غير متاح على هذا الجهاز</string>
+    <string name="speed_disconnected">غير متصل</string>
+
+    <!-- Available Networks Refresh -->
+    <string name="btn_refresh_networks">تحديث الشبكات</string>
+    <string name="refreshing_networks">جاري تحديث قائمة الشبكات...</string>
+    <string name="available_networks_title">شبكات Wi-Fi المتاحة</string>
+    <string name="connected_badge">متصل حالياً</string>
+    <string name="no_nearby_networks">لم يتم العثور على شبكات قريبة حالياً.</string>
+    <string name="scan_throttled_notice">تم عرض أحدث النتائج المتاحة؛ قيّد نظام أندرويد المسح المتكرر مؤقتاً للحفاظ على البطارية.</string>
+    <string name="scan_permission_rationale_title">إذن عرض الشبكات القريبة</string>
+    <string name="scan_permission_rationale_body">يشترط نظام أندرويد السماح بالوصول إلى الموقع فقط لقراءة أسماء شبكات Wi-Fi القريبة عند الضغط على «تحديث الشبكات». لا يقوم التطبيق بتتبع موقعك أو حفظه.</string>
+    <string name="btn_allow_permission">منح الإذن</string>
+    <string name="scan_permission_denied_notice">تعذر عرض قائمة الشبكات القريبة لأن نظام أندرويد يمنع المسح بدون إذن الموقع.</string>
+    <string name="scan_location_disabled_notice">يرجى تفعيل خدمة الموقع في الجهاز لأن نظام أندرويد يشترط ذلك لتحديث قائمة شبكات Wi-Fi.</string>
+    <string name="scan_wifi_disabled_notice">الواي فاي متوقف حالياً. يرجى تشغيل Wi-Fi لتحديث الشبكات.</string>
+
+    <!-- Main Buttons -->
+    <string name="btn_open_login_page">فتح صفحة تسجيل الدخول</string>
+    <string name="btn_detect_network_page">اكتشاف صفحة الشبكة</string>
+    <string name="btn_manual_ip">إدخال عنوان IP يدوياً</string>
+    <string name="btn_saved_networks">الشبكات المحفوظة</string>
+    <string name="btn_settings">الإعدادات</string>
+    <string name="btn_back_home">العودة إلى الرئيسية</string>
+    <string name="saved_portal_hint">آخر بوابة محفوظة:</string>
+
+    <!-- Detection -->
+    <string name="detecting_portal">جاري البحث عن صفحة تسجيل الدخول للشبكة...</string>
+    <string name="portal_detected_url">تم العثور على صفحة الشبكة:</string>
+    <string name="portal_not_detected_title">لم يتم اكتشاف صفحة تسجيل دخول تلقائياً</string>
+    <string name="portal_not_detected_hint">لا تستخدم جميع الشبكات نفس العنوان، وقد تغلق بعض الشبكات الوصول للبوابة بعد التفعيل. يمكنك إدخال عنوان IP يدوياً أو اختيار شبكة من الشبكات المحفوظة.</string>
+    <string name="portal_already_online_title">الشبكة متصلة بالإنترنت بالفعل</string>
+    <string name="portal_already_online_hint">لا توجد إعادة توجيه تلقائية حالياً لأن الاتصال مفعّل، وبعض الشبكات تغلق صفحة الدخول بعد تسجيل البطاقة. يمكنك إدخال العنوان يدوياً إذا أردت فتح لوحة الشبكة.</string>
+
+    <!-- Manual Portal Screen -->
+    <string name="manual_portal_title">إدخال عنوان IP يدوياً</string>
+    <string name="manual_portal_description">أدخل عنوان بوابة الشبكة أو رابط تسجيل الدخول الكامل كما هو مزود من مشغل الشبكة.</string>
+    <string name="manual_url_label">عنوان الصفحة أو IP</string>
+    <string name="manual_url_placeholder">مثال: http://192.168.1.1 أو http://10.0.0.1</string>
+    <string name="manual_network_name_label">اسم الشبكة (اختياري للحفظ)</string>
+    <string name="manual_network_name_placeholder">مثال: شبكة الحي</string>
+    <string name="btn_open_entered_address">فتح العنوان المدخل</string>
+    <string name="btn_save_address">حفظ العنوان للشبكات المحفوظة</string>
+    <string name="manual_saved_success">تم حفظ الشبكة بنجاح في قائمة الشبكات المحفوظة.</string>
+    <string name="manual_examples_title">أمثلة صالحة للإدخال:</string>
+    <string name="manual_examples_body">• http://192.168.1.1\n• http://10.0.0.1\n• رابط تسجيل الدخول الكامل من مشغل الشبكة (HTTP أو HTTPS)</string>
+
+    <!-- Saved Networks Screen -->
+    <string name="saved_networks_title">الشبكات المحفوظة</string>
+    <string name="search_networks_hint">ابحث باسم الشبكة...</string>
+    <string name="btn_add_network">إضافة شبكة</string>
+    <string name="no_saved_networks">لا توجد شبكات محفوظة حالياً.</string>
+    <string name="no_search_results">لا توجد شبكات مطابقة لبحثك.</string>
+    <string name="portal_address_missing">لم يتم تعيين عنوان البوابة بعد</string>
+    <string name="portal_address_missing_action">اضغط تعديل لإضافة عنوان الصفحة الخاص بهذه الشبكة.</string>
+    <string name="btn_open_portal">فتح البوابة</string>
+    <string name="btn_edit">تعديل</string>
+    <string name="btn_delete">حذف</string>
+    <string name="dialog_add_network_title">إضافة شبكة جديدة</string>
+    <string name="dialog_edit_network_title">تعديل الشبكة</string>
+    <string name="dialog_delete_title">تأكيد الحذف</string>
+    <string name="dialog_delete_message">هل أنت متأكد من حذف شبكة "%1$s" من القائمة المحفوظة؟</string>
+    <string name="field_network_name">اسم الشبكة</string>
+    <string name="field_portal_url">عنوان البوابة (اختياري الآن أو URL كامل)</string>
+    <string name="btn_save">حفظ</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_confirm_delete">نعم، حذف</string>
+
+    <!-- WebView Login Screen -->
+    <string name="webview_title">صفحة تسجيل الدخول</string>
+    <string name="btn_open_external_browser">فتح في المتصفح الخارجي</string>
+    <string name="btn_reload">إعادة التحميل</string>
+    <string name="webview_privacy_notice">جلسة محمية: لا يقوم التطبيق بحفظ أو جمع بيانات الدخول أو أرقام الكروت.</string>
+    <string name="webview_loading">جاري تحميل صفحة الشبكة الأصلية...</string>
+    <string name="webview_error_title">تعذر فتح صفحة تسجيل الدخول</string>
+    <string name="webview_error_hint">تأكد من اتصالك بشبكة Wi-Fi الصحيحة ومن صحة عنوان البوابة. ملاحظة: بعض الشبكات تمنع الوصول إلى صفحة الدخول بعد تفعيل الإنترنت، كما يمكنك تجربة الفتح في المتصفح الخارجي.</string>
+
+    <!-- First Launch Welcome Dialog -->
+    <string name="welcome_title">مرحباً بك في مساعد Wi-Fi</string>
+    <string name="welcome_intro">رفيقك السريع لإدارة اتصالات الواي فاي والوصول لصفحات تسجيل الدخول بسهولة وأمان:</string>
+    <string name="welcome_point_portal">• فتح صفحة تسجيل الدخول لشبكات الواي فاي وهوت سبوت حتى عند إعادة المحاولة لاحقاً.</string>
+    <string name="welcome_point_speed">• متابعة سرعة نقل البيانات الفعلية (التنزيل والرفع) بشكل مباشر ومختصر.</string>
+    <string name="welcome_point_refresh">• تحديث قائمة شبكات Wi-Fi المتاحة وتمييز الشبكة المتصل بها حالياً.</string>
+    <string name="welcome_point_saved">• حفظ عناوين الشبكات المفضلة وإدخال عنوان IP يدوياً عند الحاجة.</string>
+    <string name="welcome_dont_show_again">عدم إظهار هذه الرسالة مرة أخرى</string>
+    <string name="welcome_confirm_button">تمام، سدّينا!😇</string>
+
+    <!-- Contact Us & Settings -->
+    <string name="contact_us_title">تواصل معنا</string>
+    <string name="contact_us_subtitle">يسعدنا تواصلك واقتراحاتك لتطوير التطبيق</string>
+    <string name="contact_facebook_label">فيسبوك</string>
+    <string name="contact_facebook_action">فتح صفحة فيسبوك</string>
+    <string name="contact_open_failed">تعذر فتح الرابط. يرجى التأكد من وجود تطبيق فيسبوك أو متصفح إنترنت.</string>
+    <string name="settings_title">الإعدادات وحول التطبيق</string>
+    <string name="settings_app_info_title">معلومات التطبيق</string>
+    <string name="settings_version_label">رقم الإصدار</string>
+    <string name="settings_package_label">معرّف الحزمة</string>
+    <string name="settings_developer_label">المطور</string>
+    <string name="settings_help_title">دليل الاستخدام</string>
+    <string name="settings_show_welcome_button">عرض رسالة الترحيب والمساعدة</string>
+    <string name="settings_privacy_title">الخصوصية والأمان</string>
+    <string name="settings_privacy_body">يحترم تطبيق مساعد Wi-Fi خصوصيتك بالكامل. لا يجمع التطبيق أو يحفظ أو يرسل أي أسماء مستخدمين أو كلمات مرور أو أرقام بطاقات شحن أو بيانات دفع. تبقى جميع الشبكات المحفوظة وتفضيلاتك محلياً على جهازك فقط.</string>
+    <string name="settings_permissions_title">الأذونات المستخدمة</string>
+    <string name="settings_permissions_body">يستخدم التطبيق أذونات الشبكة الأساسية لاكتشاف الاتصال وبوابة الدخول وقياس حركة البيانات، ولا يطلب إذن الموقع إلا عند اختيارك «تحديث الشبكات» لأن نظام أندرويد يشترط ذلك لعرض الشبكات القريبة.</string>
+
+    <!-- Validation & Error Messages -->
+    <string name="error_wifi_disconnected">الواي فاي غير متصل. يرجى الاتصال بشبكة Wi-Fi أولاً.</string>
+    <string name="error_portal_address_missing">عنوان صفحة تسجيل الدخول غير محدد لهذه الشبكة. يمكنك تعديل الشبكة وإضافة العنوان أو إدخاله يدوياً.</string>
+    <string name="error_invalid_portal_url">عنوان البوابة غير صالح. يرجى إدخال رابط يبدأ بـ http:// أو https:// متبوعاً بعنوان IP أو اسم نطاق صحيح.</string>
+    <string name="error_empty_url">يرجى إدخال عنوان بوابة الشبكة أولاً.</string>
+    <string name="error_empty_network_name">يرجى إدخال اسم الشبكة.</string>
+    <string name="error_duplicate_network">توجد شبكة محفوظة بنفس الاسم أو بنفس العنوان مسبقاً.</string>
+    <string name="error_network_unavailable">الشبكة غير متاحة حالياً. تحقق من اتصال الواي فاي وحاول مجدداً.</string>
+    <string name="error_external_browser_failed">تعذر العثور على متصفح خارجي لفتح الرابط.</string>
+    <string name="error_restricted_network">سلوك الشبكة غير مدعوم أو مقيد من النظام. يمكنك تجربة فتح الرابط عبر المتصفح الخارجي.</string>
+</resources>

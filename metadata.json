@@ -1,0 +1,6 @@
+{
+  "name": "مساعد Wi-Fi",
+  "description": "تطبيق مساعد Wi-Fi للوصول السريع إلى صفحات تسجيل الدخول لشبكات الواي فاي وهوت سبوت ومراقبة السرعة وإدارة الشبكات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

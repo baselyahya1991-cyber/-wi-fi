@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tech_blue_deep">#071426</color>
+    <color name="tech_blue_primary">#0F294D</color>
+    <color name="tech_blue_accent">#3B82F6</color>
+    <color name="brand_black">#010001</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

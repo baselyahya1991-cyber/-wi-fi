@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.NetLogin" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/tech_blue_deep</item>
+    </style>
+
+    <style name="Theme.NetLogin.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand_black</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.NetLogin</item>
+    </style>
+</resources>
