@@ -112,15 +112,25 @@ fun HomeScreen(
     val context = LocalContext.current
     var showScanPermissionRationale by remember { mutableStateOf(false) }
 
-    val permissionToRequest = if (Build.VERSION.SDK_INT <= Build.VERSION_CODES.P) {
-        Manifest.permission.ACCESS_COARSE_LOCATION
+    val permissionsToRequest = if (Build.VERSION.SDK_INT <= Build.VERSION_CODES.P) {
+        arrayOf(Manifest.permission.ACCESS_COARSE_LOCATION)
     } else {
-        Manifest.permission.ACCESS_FINE_LOCATION
+        arrayOf(
+            Manifest.permission.ACCESS_FINE_LOCATION,
+            Manifest.permission.ACCESS_COARSE_LOCATION,
+        )
     }
 
     val scanPermissionLauncher = rememberLauncherForActivityResult(
-        contract = ActivityResultContracts.RequestPermission(),
-    ) { granted ->
+        contract = ActivityResultContracts.RequestMultiplePermissions(),
+    ) { results ->
+        val fineGranted = results[Manifest.permission.ACCESS_FINE_LOCATION] == true
+        val coarseGranted = results[Manifest.permission.ACCESS_COARSE_LOCATION] == true
+        val granted = if (Build.VERSION.SDK_INT <= Build.VERSION_CODES.P) {
+            fineGranted || coarseGranted
+        } else {
+            fineGranted
+        }
         viewModel.onPermissionResultForScan(granted)
     }
 
@@ -164,7 +174,7 @@ fun HomeScreen(
                 TactilePrimaryButton(
                     onClick = {
                         showScanPermissionRationale = false
-                        scanPermissionLauncher.launch(permissionToRequest)
+                        scanPermissionLauncher.launch(permissionsToRequest)
                     },
                     contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
                     modifier = Modifier.testTag("confirm_scan_permission_button"),
@@ -419,13 +429,13 @@ private fun WifiStatusCard(
 ) {
     val isConnected = wifiState is WifiConnectionState.Connected
     val accentColor = when {
-        !isConnected -> StatusErrorRed
-        (wifiState as WifiConnectionState.Connected).hasCaptivePortalCapability -> StatusPortalAmber
+        wifiState !is WifiConnectionState.Connected -> StatusErrorRed
+        wifiState.hasCaptivePortalCapability -> StatusPortalAmber
         else -> StatusConnectedGreen
     }
     val badgeBg = when {
-        !isConnected -> StatusErrorContainer
-        (wifiState as WifiConnectionState.Connected).hasCaptivePortalCapability -> StatusPortalContainer
+        wifiState !is WifiConnectionState.Connected -> StatusErrorContainer
+        wifiState.hasCaptivePortalCapability -> StatusPortalContainer
         else -> StatusConnectedContainer
     }
 
